@@ -4,22 +4,22 @@
 <head>
         <meta http-equiv="X-UA-Compatible" content="IE=9,chrome=1"/>
     <meta charset="utf-8"/>
-<title>Kelli Shimazu | RESEARCH</title>
+<title>Kelli Shimazu</title>
 <meta name="fb_admins_meta_tag" content=""/>
 <meta name="keywords" content="Kelli, Shimazu"/>
 <meta name="description" content="Personal website displaying past and present engineering projects."/>
 <link rel="shortcut icon" href="http://www.wix.com/favicon.ico" type="image/x-icon"/>
 <link rel="apple-touch-icon" href="http://www.wix.com/favicon.ico" type="image/x-icon"/>
-<link rel="canonical" href="http://kellishimazu.wix.com/kelli-shimazu#!research/c6zp"/>
-    <meta http-equiv="X-Wix-Renderer-Server" content="app28.tam"/>
+<link rel="canonical" href="http://kellishimazu.wix.com/kelli-shimazu"/>
+    <meta http-equiv="X-Wix-Renderer-Server" content="app46.tam"/>
 <meta http-equiv="X-Wix-Meta-Site-Id" content="1f45f7cd-5be7-4b87-b9bf-d072cf9c78ba"/>
 <meta http-equiv="X-Wix-Application-Instance-Id" content="f97a2dbb-eac4-4926-a4bd-cffc0cb47775"/>
 <meta http-equiv="X-Wix-Published-Version" content="30"/>
 
-<meta http-equiv="etag" content="612744c6709954f656c9d39645dd07bb"/>
-<meta property="og:title" content="Kelli Shimazu | RESEARCH"/>
+<meta http-equiv="etag" content="198ca584ab78a3916dff00566ac3172b"/>
+<meta property="og:title" content="Kelli Shimazu"/>
 <meta property="og:type" content="article"/>
-<meta property="og:url" content="http://kellishimazu.wix.com/kelli-shimazu#!research/c6zp"/>
+<meta property="og:url" content="http://kellishimazu.wix.com/kelli-shimazu"/>
 <meta property="og:site_name" content="Kelli Shimazu"/>
 <meta property="og:description" content="Personal website displaying past and present engineering projects."/>
 <meta name="SKYPE_TOOLBAR" content="SKYPE_TOOLBAR_PARSER_COMPATIBLE"/>
@@ -67,146 +67,40 @@
 </nav>
 
     </header>
-<section class="page" id="c6zp">
-                <div id="icnpifqc" class="Text">
-    <h2 class="font_2">RESEARCH </h2>
+<section class="page" id="mainPage">
+                <div id="WRchTxt6" class="Text">
+    <h3 style="line-height: 1.2em;" class="font_3"><span style="line-height: 1.2em;"><span class="color_14"><strong>Hello, </strong></span></span></h3>
+
+<h4 style="line-height: 1.2em;" class="font_4"><span style="line-height: 1.2em;"><span class="color_14">a bit about me:</span></span></h4>
 
 </div>
 
 
-            <span id="icnpifqg_6">
-    <!-- placeholder for component of data type=None -->
-</span>
-            <ul id="icnpifqc_0" class="Gallery" type="wysiwyg.viewer.components.SliderGallery">
-    <li id="image_m79" itemscope itemtype="http://schema.org/ImageObject">
-            <a href="http://kellishimazu.wix.com/kelli-shimazu#!perching-landing-gear.jpg/zoom/c6zp/image_m79">
-                    <img src="http://static.wixstatic.com/media/f34a59_fa351a3a58c543b3990deab25e49f209.jpg_srz_530_353_85_22_0.50_1.20_0.00_jpg_srz" alt="perching landing gear.JPG" itemprop="contentURL" width="530" height="353"/>
-    </a>                <span itemprop="description">Prototype of gravity actuated four bar linkage perching landing gear.</span>
-    </li>
+            <div id="WPht4" itemscope itemtype="http://schema.org/ImageObject" class="image">
 
-    <li id="image_1yah" itemscope itemtype="http://schema.org/ImageObject">
-            <a href="http://kellishimazu.wix.com/kelli-shimazu#!claw.jpg/zoom/c6zp/image_1yah">
-                    <img src="http://static.wixstatic.com/media/f34a59_e82b3912b7b343ab947f3288d3ca29b2.jpg_srz_530_218_85_22_0.50_1.20_0.00_jpg_srz" alt="claw.JPG" itemprop="contentURL" width="530" height="218"/>
-    </a>                <span itemprop="description">Soldiworks render of claw digits . White part is made from ABS and the red part is NinjaFlex fliament material from Makerbot.</span>
-    </li>
+            <img src="http://static.wixstatic.com/media/f34a59_73a6164141f645708949451a525fcb04.jpg_srz_398_398_85_22_0.50_1.20_0.00_jpg_srz" alt="" title="10628014_2454148709635_6176049309773063187_n.jpg" itemprop="contentURL" width="398" height="398"/>
+    
+    
+</div>
 
-    <li id="image_1hve" itemscope itemtype="http://schema.org/ImageObject">
-            <a href="http://kellishimazu.wix.com/kelli-shimazu#!mini.jpg/zoom/c6zp/image_1hve">
-                    <img src="http://static.wixstatic.com/media/f34a59_690e8493c0ad4d48ac7e320e58fd09aa.jpg_srz_530_144_85_22_0.50_1.20_0.00_jpg_srz" alt="mini.JPG" itemprop="contentURL" width="530" height="144"/>
-    </a>                <span itemprop="description">Render of miniaturized version of four bar linkage landing gear. This would be used for the very small drones.</span>
-    </li>
+            <a id="StBttn3"  href="http://kellishimazu.wix.com/kelli-shimazu#!resume/c46c"  target="_self"  class="Button">Resume</a>
 
-    <li id="image_1xfn" itemscope itemtype="http://schema.org/ImageObject">
-            <a href="http://kellishimazu.wix.com/kelli-shimazu#!hook.jpg/zoom/c6zp/image_1xfn">
-                    <img src="http://static.wixstatic.com/media/f34a59_23b19011b6504b8cafc15f274f1f6174.jpg_srz_530_344_85_22_0.50_1.20_0.00_jpg_srz" alt="hook.jpg" itemprop="contentURL" width="530" height="344"/>
-    </a>                <span itemprop="description">Render of haning landing gear in three different views.</span>
-    </li>
+            <a id="StBttn4"  href="http://kellishimazu.wix.com/kelli-shimazu#!projects/cm8a"  target="_self"  class="Button">Projects</a>
 
-    <li id="image_24eb" itemscope itemtype="http://schema.org/ImageObject">
-            <a href="http://kellishimazu.wix.com/kelli-shimazu#!hook1.jpg/zoom/c6zp/image_24eb">
-                    <img src="http://static.wixstatic.com/media/f34a59_eaa73f8b55dc41e3a0cc3c59fafd789c.jpg_srz_530_297_85_22_0.50_1.20_0.00_jpg_srz" alt="hook1.JPG" itemprop="contentURL" width="530" height="297"/>
-    </a>                <span itemprop="description">Render of hanging landing gear on large drone chassis. ABS and NinjaFlex filament was used to make the passive actuated hooks.</span>
-    </li>
+            <a id="StBttn5"  target="_self"  class="Button">Research</a>
 
-    <li id="image_1k7m" itemscope itemtype="http://schema.org/ImageObject">
-            <a href="http://kellishimazu.wix.com/kelli-shimazu#!takeoff1.jpg/zoom/c6zp/image_1k7m">
-                    <img src="http://static.wixstatic.com/media/f34a59_15d579b743e64658b285b450a81e8b95.jpg_srz_530_163_85_22_0.50_1.20_0.00_jpg_srz" alt="takeoff1.jpg" itemprop="contentURL" width="530" height="163"/>
-    </a>                <span itemprop="description">Frames of the takeoff of the drone from perched position.</span>
-    </li>
+            <div id="WRchTxtg" class="Text">
+    <p style="line-height: 1.5em; text-align: center;" class="font_8"><span style="line-height:1.5em;">Kelli Shimazu</span></p>
 
-</ul>
-            <section class="container" id="icnpifqd" >
-            <div id="icnpifqd_0" class="Text">
-    <h6 style="line-height: 1.2em;" class="font_6"><span class="color_16"><span style="line-height: 1.2em;">Project |01</span></span></h6>
+<p style="line-height: 1.5em; text-align: center;" class="font_8"><span style="line-height:1.5em;">1000 Olin Way MB 265</span></p>
 
-<p class="font_7"> </p>
+<p style="line-height: 1.5em; text-align: center;" class="font_8"><span style="line-height:1.5em;">Needham, MA 02492</span></p>
+
+<p style="line-height: 1.5em; text-align: center;" class="font_8">Phone: 808-497-4016</p>
 
 </div>
 
 
-    </section>
-
-            <span id="icnpifqf_0">
-    <!-- placeholder for component of data type=None -->
-</span>
-            <div id="icnpifqe" class="Text">
-    <h6 style="line-height: 1.2em;" class="font_6"><span style="line-height: 1.2em;">Project |01 Perching Landing Gear</span></h6>
-
-<h6 style="line-height: 1.2em;" class="font_6"><span style="line-height: 1.2em;">​</span></h6>
-
-<p class="font_8">This research project was done mostly over the 2015 summer. The goal was to make a landing gear that would land on a branch or a bar like object and be able make adjustments as well as takeoff. We created various designs that enable us to land on a variety of objects as well as use the landing gear for a variety of drone sizes. Our official website is <span style="font-size:15px;"><span style="font-weight:bold;"><span style="text-decoration:underline;"><a href="http://faculty.olin.edu/~clee1/" target="_blank" rel="nofollow">faculty.olin.edu/~clee1/.</a></span></span></span><span style="font-size:15px;"><span style="font-weight:bold;"><span style="text-decoration:underline;"><a href="https://drive.google.com/folderview?id=0B7EGPuo_8U_AfkdRMVFrV054UWtOSEhpMlRwM0VQeVdzV2JHQnZFSXliOU1tQUdFck80Ums&amp;usp=sharing" target="_blank" rel="nofollow"> </a></span></span></span><a href="https://drive.google.com/folderview?id=0B7EGPuo_8U_AfkdRMVFrV054UWtOSEhpMlRwM0VQeVdzV2JHQnZFSXliOU1tQUdFck80Ums&amp;usp=sharing" target="_blank" rel="nofollow">Research is still ongoing so final products as well as results will change.</a></p>
-
-</div>
-
-
-            <span id="icnpifqg_7">
-    <!-- placeholder for component of data type=None -->
-</span>
-            <section class="container" id="icnpifqg_1" >
-            <div id="icnpifqg_2" class="Text">
-    <h6 style="line-height: 1.2em;" class="font_6"><span class="color_16"><span style="line-height: 1.2em;">Project |02</span></span></h6>
-
-<p class="font_7"> </p>
-
-</div>
-
-
-    </section>
-
-            <ul id="icnpifqd_1" class="Gallery" type="wysiwyg.viewer.components.SliderGallery">
-    <li id="image_7h1" itemscope itemtype="http://schema.org/ImageObject">
-            <a href="http://kellishimazu.wix.com/kelli-shimazu#!pacif-preview.jpg/zoom/c6zp/image_7h1">
-                    <img src="http://static.wixstatic.com/media/f34a59_609c0a691ba14520920e24b9d89667dc.jpg_srz_530_353_85_22_0.50_1.20_0.00_jpg_srz" alt="pacif-preview.JPG" itemprop="contentURL" width="530" height="353"/>
-    </a>                <span itemprop="description">Render of general pacifier and teeth assembly.</span>
-    </li>
-
-    <li id="image_c0z" itemscope itemtype="http://schema.org/ImageObject">
-            <a href="http://kellishimazu.wix.com/kelli-shimazu#!stress-strain.png/zoom/c6zp/image_c0z">
-                    <img src="http://static.wixstatic.com/media/f34a59_2a0ae99eda3b4228a44a1d3670b41dc0.png_srz_530_224_85_22_0.50_1.20_0.00_png_srz" alt="stress-strain.png" itemprop="contentURL" width="530" height="224"/>
-    </a>                <span itemprop="description">Strain curve from materials testing to properly analyze the nonlinear silicon material.</span>
-    </li>
-
-    <li id="image_21jy" itemscope itemtype="http://schema.org/ImageObject">
-            <a href="http://kellishimazu.wix.com/kelli-shimazu#!tesini1.jpg/zoom/c6zp/image_21jy">
-                    <img src="http://static.wixstatic.com/media/f34a59_713d84e3c5fd4b5a843c38673b1e9931.jpg_srz_530_129_85_22_0.50_1.20_0.00_jpg_srz" alt="tesini1.jpg" itemprop="contentURL" width="530" height="129"/>
-    </a>                <span itemprop="description">Dr. Tesini's bulb. This differs from other bulbs due to its inner ribbing and convex curved shape on the bottom part of the bulb. This supposedly keeps the bulb from collapsing in the mouth.</span>
-    </li>
-
-    <li id="image_j90" itemscope itemtype="http://schema.org/ImageObject">
-            <a href="http://kellishimazu.wix.com/kelli-shimazu#!tesini2.jpg/zoom/c6zp/image_j90">
-                    <img src="http://static.wixstatic.com/media/f34a59_00e521db557e4db7beb26c342451ab35.jpg_srz_530_117_85_22_0.50_1.20_0.00_jpg_srz" alt="tesini2.jpg" itemprop="contentURL" width="530" height="117"/>
-    </a>                <span itemprop="description">This is the tommee tippee model.</span>
-    </li>
-
-    <li id="image_1tgb" itemscope itemtype="http://schema.org/ImageObject">
-            <a href="http://kellishimazu.wix.com/kelli-shimazu#!nukmodel.jpg/zoom/c6zp/image_1tgb">
-                    <img src="http://static.wixstatic.com/media/f34a59_a68d77f66b3b4e47858fee644d1e5c48.jpg_srz_530_124_85_22_0.50_1.20_0.00_jpg_srz" alt="nukmodel.jpg" itemprop="contentURL" width="530" height="124"/>
-    </a>                <span itemprop="description">Since we didn't have a nuk pacifier cad readily available to us we had to scan and use Fusion 360 to get our model. We then smoothed  out the features and hollowed out the inside. Notice how the pacifier has a concave shape on the bottom.</span>
-    </li>
-
-    <li id="image_12s4" itemscope itemtype="http://schema.org/ImageObject">
-            <a href="http://kellishimazu.wix.com/kelli-shimazu#!soothiemodel.jpg/zoom/c6zp/image_12s4">
-                    <img src="http://static.wixstatic.com/media/f34a59_b97a5b6d2ef94470a4590416b151d6b8.jpg_srz_530_128_85_22_0.50_1.20_0.00_jpg_srz" alt="soothiemodel.jpg" itemprop="contentURL" width="530" height="128"/>
-    </a>                <span itemprop="description">This is a general commercially produced cherry drop pacifier.</span>
-    </li>
-
-</ul>
-            <span id="icnpifqf_1">
-    <!-- placeholder for component of data type=None -->
-</span>
-            <div id="icnpifqe_0" class="Text">
-    <h6 style="line-height: 1.2em;" class="font_6"><span style="line-height: 1.2em;">Project |02 Pacifier </span></h6>
-
-<h6 style="line-height: 1.2em;" class="font_6"><span style="line-height: 1.2em;">​</span></h6>
-
-<p class="font_8">This research project was done mostly over the 2015 summer. The goal was to test Dr. Tesini's new pacifier against commercially available pacifiers using Solidworks FEA. We added pressures to the bulb to simulate sucking pressure as well as tongue pressure experienced from non-nutritive sucking. Our official website is <span style="font-size:15px;"><span style="font-weight:bold;"><span style="text-decoration:underline;"><a href="http://faculty.olin.edu/~clee1/" target="_blank" rel="nofollow">faculty.olin.edu/~clee1/</a></span></span></span><span style="font-size:15px;"><span style="font-weight:bold;"><span style="text-decoration:underline;"><a href="https://drive.google.com/folderview?id=0B7EGPuo_8U_AfkdRMVFrV054UWtOSEhpMlRwM0VQeVdzV2JHQnZFSXliOU1tQUdFck80Ums&amp;usp=sharing" target="_blank" rel="nofollow">. </a></span></span></span><a href="https://drive.google.com/folderview?id=0B7EGPuo_8U_AfkdRMVFrV054UWtOSEhpMlRwM0VQeVdzV2JHQnZFSXliOU1tQUdFck80Ums&amp;usp=sharing" target="_blank" rel="nofollow">Research is still ongoing so final products as well as results will change.</a></p>
-
-</div>
-
-
-            <span id="icnpifqg_8">
-    <!-- placeholder for component of data type=None -->
-</span>
     </section>
 <footer class="container" id="SITE_FOOTER" >
     </footer>
